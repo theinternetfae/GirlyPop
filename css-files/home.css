@@ -122,6 +122,18 @@ main {
     align-items: center;
 }
 
+.sm-nav .sm-profile {
+    padding: 2rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 1rem 1rem 0 0;
+    justify-content: center;
+    z-index: 60;
+}
+
 .sm-nav .sm-profile .profile-border {
     height: 4rem;
     width: 4rem;
@@ -143,24 +155,6 @@ main {
     width: 100%;
     object-fit: cover;
     border-radius: 100%;
-}
-
-.sm-nav .sm-profile {
-    padding: 2rem 1rem;
-    display: flex;
-    background-color: var(--base-bg);
-    border-radius: 1rem 1rem 0 0;
-    justify-content: center;
-}
-
-.sm-nav .sm-profile a {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    align-items: center;
-    gap: .6rem;
-    text-decoration: none;
-    color: black;
 }
 
 

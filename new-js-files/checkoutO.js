@@ -1,5 +1,7 @@
 import { getCart } from "./General files/storageO.js";
-import { convertPrice, handleChatSection, removeFromCart } from "./General files/utilsO.js";
+import { convertPrice, handleChatSection, navOrignalUserProfile, removeFromCart } from "./General files/utilsO.js";
+
+navOrignalUserProfile();
 
 let cart = getCart();
 

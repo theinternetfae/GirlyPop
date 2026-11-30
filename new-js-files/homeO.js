@@ -1,6 +1,8 @@
 import { getProductsStorage } from "./General files/productsO.js";
-import { generateDetailPage, generateProductCard, handleChatSection, searchItems, shuffleArray } from "./General files/utilsO.js";
+import { generateDetailPage, generateProductCard, handleChatSection, navOrignalUserProfile, searchItems, shuffleArray } from "./General files/utilsO.js";
 
+
+navOrignalUserProfile();
 
 const products = getProductsStorage();
 
