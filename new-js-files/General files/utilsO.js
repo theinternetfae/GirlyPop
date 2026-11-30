@@ -34,6 +34,28 @@ export function convertPrice(price) {
 
 
 
+//GET ORIGINAL USER PROFILE
+export function navOrignalUserProfile() {
+
+    const profile = document.querySelectorAll('.profile-user');
+
+    profile.forEach(p => {
+
+        p.addEventListener('click', () => {
+    
+            localStorage.clear('user');
+            window.location.assign('profile.html');    
+    
+        })
+
+    })
+
+
+}
+
+
+
+
 //GENERATE PRODUCT CARD 
 export function generateProductCard(relevantArray = generalProducts, displayField, user) {
     

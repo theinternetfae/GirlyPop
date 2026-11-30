@@ -1,6 +1,8 @@
 import { getProductsStorage } from "./General files/productsO.js";
 import { getUser } from "./General files/storageO.js";
-import { generateDetailPage, generateProductCard, handleChatSection, searchItems } from "./General files/utilsO.js";
+import { generateDetailPage, generateProductCard, handleChatSection, navOrignalUserProfile, searchItems } from "./General files/utilsO.js";
+
+navOrignalUserProfile();
 
 const burger = document.querySelector('.burger');
 const smNav = document.querySelector('.sm-nav');
@@ -17,8 +19,6 @@ burger.addEventListener("click", () => {
     console.log("Clicked!");
 
 })
-
-
 
 
 //GET PROFILE LAYOUT + USER DETAILS INTEGRATED
