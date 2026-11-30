@@ -1,8 +1,6 @@
 import { getProductsStorage } from "./General files/productsO.js";
 import { getUser } from "./General files/storageO.js";
-import { generateDetailPage, generateProductCard, handleChatSection, navOrignalUserProfile, searchItems } from "./General files/utilsO.js";
-
-navOrignalUserProfile();
+import { generateDetailPage, generateProductCard, handleChatSection, searchItems } from "./General files/utilsO.js";
 
 const burger = document.querySelector('.burger');
 const smNav = document.querySelector('.sm-nav');
@@ -26,6 +24,9 @@ function getLayout() {
 
     const sectOne = document.querySelector('.sect-one');
     const sectTwo = document.querySelector('.sect-two');
+    const docTitle = document.querySelector('title');
+
+    docTitle.innerHTML = `${currentUser.defaultUser ? "Your profile" : `@${currentUser.username}`} - GirlyPop`
 
     sectOne.innerHTML=`<section class="profile-banner">
             <img src="${currentUser.banner}" alt="banner-img">

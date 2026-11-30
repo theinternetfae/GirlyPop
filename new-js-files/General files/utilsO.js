@@ -50,9 +50,8 @@ export function navOrignalUserProfile() {
 
     })
 
-
 }
-
+navOrignalUserProfile();
 
 
 
