@@ -102,7 +102,7 @@ getLayout();
 
 //GET USER PRODUCTS ARRAY THEN DISPLAY
 const generalProducts = getProductsStorage();
-const userProducts = generalProducts.filter(p => p.vendor.toLowerCase() === "reynacole");
+const userProducts = generalProducts.filter(p => p.vendor.toLowerCase() === currentUser.username);
 const productDisplay = document.querySelector('.products-display');
 
 generateProductCard(userProducts, productDisplay, currentUser.defaultUser);
